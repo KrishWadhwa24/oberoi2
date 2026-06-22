@@ -31,11 +31,9 @@ declare module '$env/static/private' {
 	export const npm_config_userconfig: string;
 	export const COLORTERM: string;
 	export const npm_config_cache: string;
-	export const npm_package_dev_optional: string;
 	export const XDG_MENU_PREFIX: string;
 	export const TERM_PROGRAM_VERSION: string;
 	export const QT_IM_MODULES: string;
-	export const npm_package_integrity: string;
 	export const NODE: string;
 	export const SSH_AUTH_SOCK: string;
 	export const MEMORY_PRESSURE_WRITE: string;
@@ -47,10 +45,9 @@ declare module '$env/static/private' {
 	export const npm_config_globalconfig: string;
 	export const EDITOR: string;
 	export const PWD: string;
-	export const LOGNAME: string;
 	export const XDG_SESSION_DESKTOP: string;
+	export const LOGNAME: string;
 	export const XDG_SESSION_TYPE: string;
-	export const npm_package_dev: string;
 	export const npm_config_init_module: string;
 	export const SYSTEMD_EXEC_PID: string;
 	export const OMF_PATH: string;
@@ -62,25 +59,23 @@ declare module '$env/static/private' {
 	export const GDM_LANG: string;
 	export const HOME: string;
 	export const USERNAME: string;
-	export const npm_package_peer: string;
 	export const LANG: string;
 	export const XDG_CURRENT_DESKTOP: string;
 	export const npm_package_version: string;
 	export const MEMORY_PRESSURE_WATCH: string;
-	export const VTE_VERSION: string;
+	export const STARSHIP_SHELL: string;
 	export const WAYLAND_DISPLAY: string;
-	export const npm_package_resolved: string;
 	export const GIT_ASKPASS: string;
 	export const INVOCATION_ID: string;
 	export const MANAGERPID: string;
 	export const INIT_CWD: string;
 	export const CHROME_DESKTOP: string;
+	export const STARSHIP_SESSION_KEY: string;
 	export const npm_lifecycle_script: string;
 	export const GJS_DEBUG_OUTPUT: string;
 	export const VSCODE_GIT_ASKPASS_EXTRA_ARGS: string;
 	export const GNOME_SETUP_DISPLAY: string;
 	export const VSCODE_PYTHON_AUTOACTIVATE_GUARD: string;
-	export const npm_package_optional: string;
 	export const npm_config_npm_version: string;
 	export const XDG_SESSION_CLASS: string;
 	export const TERM: string;
@@ -95,6 +90,7 @@ declare module '$env/static/private' {
 	export const MANAGERPIDFDID: string;
 	export const npm_config_user_agent: string;
 	export const npm_execpath: string;
+	export const FC_FONTATIONS: string;
 	export const XDG_RUNTIME_DIR: string;
 	export const npm_package_json: string;
 	export const BUN_INSTALL: string;
@@ -106,7 +102,6 @@ declare module '$env/static/private' {
 	export const PATH: string;
 	export const npm_config_node_gyp: string;
 	export const GDMSESSION: string;
-	export const ORIGINAL_XDG_CURRENT_DESKTOP: string;
 	export const DBUS_SESSION_BUS_ADDRESS: string;
 	export const npm_config_global_prefix: string;
 	export const MAIL: string;
@@ -115,9 +110,9 @@ declare module '$env/static/private' {
 	export const npm_node_execpath: string;
 	export const GIO_LAUNCHED_DESKTOP_FILE: string;
 	export const GOPATH: string;
-	export const npm_package_engines_node: string;
 	export const TERM_PROGRAM: string;
 	export const _: string;
+	export const NODE_ENV: string;
 }
 
 /**
@@ -154,11 +149,9 @@ declare module '$env/dynamic/private' {
 		npm_config_userconfig: string;
 		COLORTERM: string;
 		npm_config_cache: string;
-		npm_package_dev_optional: string;
 		XDG_MENU_PREFIX: string;
 		TERM_PROGRAM_VERSION: string;
 		QT_IM_MODULES: string;
-		npm_package_integrity: string;
 		NODE: string;
 		SSH_AUTH_SOCK: string;
 		MEMORY_PRESSURE_WRITE: string;
@@ -170,10 +163,9 @@ declare module '$env/dynamic/private' {
 		npm_config_globalconfig: string;
 		EDITOR: string;
 		PWD: string;
-		LOGNAME: string;
 		XDG_SESSION_DESKTOP: string;
+		LOGNAME: string;
 		XDG_SESSION_TYPE: string;
-		npm_package_dev: string;
 		npm_config_init_module: string;
 		SYSTEMD_EXEC_PID: string;
 		OMF_PATH: string;
@@ -185,25 +177,23 @@ declare module '$env/dynamic/private' {
 		GDM_LANG: string;
 		HOME: string;
 		USERNAME: string;
-		npm_package_peer: string;
 		LANG: string;
 		XDG_CURRENT_DESKTOP: string;
 		npm_package_version: string;
 		MEMORY_PRESSURE_WATCH: string;
-		VTE_VERSION: string;
+		STARSHIP_SHELL: string;
 		WAYLAND_DISPLAY: string;
-		npm_package_resolved: string;
 		GIT_ASKPASS: string;
 		INVOCATION_ID: string;
 		MANAGERPID: string;
 		INIT_CWD: string;
 		CHROME_DESKTOP: string;
+		STARSHIP_SESSION_KEY: string;
 		npm_lifecycle_script: string;
 		GJS_DEBUG_OUTPUT: string;
 		VSCODE_GIT_ASKPASS_EXTRA_ARGS: string;
 		GNOME_SETUP_DISPLAY: string;
 		VSCODE_PYTHON_AUTOACTIVATE_GUARD: string;
-		npm_package_optional: string;
 		npm_config_npm_version: string;
 		XDG_SESSION_CLASS: string;
 		TERM: string;
@@ -218,6 +208,7 @@ declare module '$env/dynamic/private' {
 		MANAGERPIDFDID: string;
 		npm_config_user_agent: string;
 		npm_execpath: string;
+		FC_FONTATIONS: string;
 		XDG_RUNTIME_DIR: string;
 		npm_package_json: string;
 		BUN_INSTALL: string;
@@ -229,7 +220,6 @@ declare module '$env/dynamic/private' {
 		PATH: string;
 		npm_config_node_gyp: string;
 		GDMSESSION: string;
-		ORIGINAL_XDG_CURRENT_DESKTOP: string;
 		DBUS_SESSION_BUS_ADDRESS: string;
 		npm_config_global_prefix: string;
 		MAIL: string;
@@ -238,9 +228,9 @@ declare module '$env/dynamic/private' {
 		npm_node_execpath: string;
 		GIO_LAUNCHED_DESKTOP_FILE: string;
 		GOPATH: string;
-		npm_package_engines_node: string;
 		TERM_PROGRAM: string;
 		_: string;
+		NODE_ENV: string;
 		[key: `PUBLIC_${string}`]: undefined;
 		[key: `${string}`]: string | undefined;
 	}

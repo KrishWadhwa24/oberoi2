@@ -1,7 +1,8 @@
 <script>
-    import INTRO from "./intro/+page.svelte"
-    import Contents from "./contents/+page.svelte"
-    import Dining from "./dining/+page.svelte"
+    import Hero from "$lib/components/Hero.svelte";
+    import PageLinks from "$lib/components/PageLinks.svelte";
 </script>
-<INTRO />
-<Contents />
+
+<Hero />
+<PageLinks />
+

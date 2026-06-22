@@ -8,22 +8,18 @@ export const nodes = [
 	() => import('./nodes/4'),
 	() => import('./nodes/5'),
 	() => import('./nodes/6'),
-	() => import('./nodes/7'),
-	() => import('./nodes/8'),
-	() => import('./nodes/9')
+	() => import('./nodes/7')
 ];
 
 export const server_loads = [];
 
 export const dictionary = {
 		"/": [2],
-		"/contents": [3],
-		"/dining": [4],
-		"/elevated": [5],
-		"/experience": [6],
-		"/intro": [7],
-		"/shopping": [8],
-		"/sightseeing": [9]
+		"/dining": [3],
+		"/elevated": [4],
+		"/experience": [5],
+		"/shopping": [6],
+		"/sightseeing": [7]
 	};
 
 export const hooks = {
